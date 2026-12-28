@@ -5,9 +5,9 @@
 <br />
 <br />
 
-<a href="https://www.linkedin.com/in/s-sathiyaseelan"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="42" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/s-sathiyaseelan"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="42" alt="LinkedIn" /></a>
 &nbsp;
-<a href="https://github.com/sathiya6060"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="42" alt="GitHub" /></a>
+<a href="https://github.com/sathiya6060"><img src="https://skillicons.dev/icons?i=github&theme=light" height="42" alt="GitHub" /></a>
 
 <br />
 
@@ -38,16 +38,16 @@ the change small, and verify with tests and CI before calling it done.
 
 |  | Area | Work |
 |---|---|---|
-| <img src="https://skillicons.dev/icons?i=java&theme=dark" height="36" alt="Java" /> | **Production support (L2/L3)** | Incident management, RCA, problem follow-through until closure |
-| <img src="https://skillicons.dev/icons?i=spring&theme=dark" height="36" alt="Spring" /> | **Application investigation** | Java and Spring applications on Tomcat, REST API failures, database checks |
-| <img src="https://skillicons.dev/icons?i=elasticsearch&theme=dark" height="36" alt="Elasticsearch" /> | **Monitoring and logs** | ELK log analysis, Kafka and Autosys job and batch monitoring |
-| <img src="https://skillicons.dev/icons?i=linux&theme=dark" height="36" alt="Linux" /> | **Process** | ServiceNow and JIRA incident workflow, change and release support, DR drills |
+| <img src="https://skillicons.dev/icons?i=java&theme=light" height="36" alt="Java" /> | **Production support (L2/L3)** | Incident management, RCA, problem follow-through until closure |
+| <img src="https://skillicons.dev/icons?i=spring&theme=light" height="36" alt="Spring" /> | **Application investigation** | Java and Spring applications on Tomcat, REST API failures, database checks |
+| <img src="https://skillicons.dev/icons?i=elasticsearch&theme=light" height="36" alt="Elasticsearch" /> | **Monitoring and logs** | ELK log analysis, Kafka and Autosys job and batch monitoring |
+| <img src="https://skillicons.dev/icons?i=linux&theme=light" height="36" alt="Linux" /> | **Process** | ServiceNow and JIRA incident workflow, change and release support, DR drills |
 
 ## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,bash,spring,angular&theme=dark" height="54" alt="Java, Python, Shell, Spring, Angular" />
+<img src="https://skillicons.dev/icons?i=java,python,bash,spring,angular&theme=light" height="54" alt="Java, Python, Shell, Spring, Angular" />
 
 <br />
 
@@ -56,7 +56,7 @@ the change small, and verify with tests and CI before calling it done.
 <br />
 <br />
 
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,kafka,elasticsearch,linux,github&theme=dark" height="54" alt="PostgreSQL, MySQL, Kafka, Elasticsearch, Linux, GitHub" />
+<img src="https://skillicons.dev/icons?i=postgresql,mysql,kafka,elasticsearch,linux,github&theme=light" height="54" alt="PostgreSQL, MySQL, Kafka, Elasticsearch, Linux, GitHub" />
 
 <br />
 
