@@ -5,20 +5,12 @@
 <br />
 <br />
 
-<a href="https://www.linkedin.com/in/s-sathiyaseelan"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="48" alt="LinkedIn" /></a>
-&nbsp;&nbsp;
 <a href="https://github.com/sathiya6060"><img src="https://skillicons.dev/icons?i=github&theme=light" height="48" alt="GitHub" /></a>
 
 <br />
 <br />
 
-<a href="https://www.linkedin.com/in/s-sathiyaseelan"><b>LinkedIn</b></a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
 Chennai, India
-
-<br />
-
-<a href="mailto:sweetsathiyaseelan@gmail.com">sweetsathiyaseelan@gmail.com</a>
 
 <br />
 <br />
