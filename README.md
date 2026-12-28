@@ -1,25 +1,31 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sathiya6060/sathiya6060/main/banner.png?v=5" alt="Sathiyaseelan S — Java Production Support Engineer (L2/L3), Chennai, India" width="100%" />
+<img src="./banner.png" alt="Sathiyaseelan S — Java Production Support Engineer (L2/L3), Chennai, India" width="640" />
 
 <br />
 <br />
 
-<a href="https://www.linkedin.com/in/s-sathiyaseelan"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="42" alt="LinkedIn" /></a>
-&nbsp;
-<a href="https://github.com/sathiya6060"><img src="https://skillicons.dev/icons?i=github&theme=light" height="42" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/s-sathiyaseelan"><img src="https://skillicons.dev/icons?i=linkedin&theme=light" height="48" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="https://github.com/sathiya6060"><img src="https://skillicons.dev/icons?i=github&theme=light" height="48" alt="GitHub" /></a>
 
 <br />
+<br />
 
-<a href="https://www.linkedin.com/in/s-sathiyaseelan">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:sweetsathiyaseelan@gmail.com">sweetsathiyaseelan@gmail.com</a>
+<a href="https://www.linkedin.com/in/s-sathiyaseelan"><b>LinkedIn</b></a>
 &nbsp;&nbsp;·&nbsp;&nbsp;
 Chennai, India
 
 <br />
 
-<sub>Open to Java Production / Application Support (L2/L3) roles — Chennai or remote, India</sub>
+<a href="mailto:sweetsathiyaseelan@gmail.com">sweetsathiyaseelan@gmail.com</a>
+
+<br />
+<br />
+
+<b>Open to Java Production / Application Support (L2/L3) roles</b>
+
+<sub>Chennai or remote, India</sub>
 
 </div>
 
@@ -36,39 +42,47 @@ the change small, and verify with tests and CI before calling it done.
 
 ## What I do
 
-|  | Area | Work |
-|---|---|---|
-| <img src="https://skillicons.dev/icons?i=java&theme=light" height="36" alt="Java" /> | **Production support (L2/L3)** | Incident management, RCA, problem follow-through until closure |
-| <img src="https://skillicons.dev/icons?i=spring&theme=light" height="36" alt="Spring" /> | **Application investigation** | Java and Spring applications on Tomcat, REST API failures, database checks |
-| <img src="https://skillicons.dev/icons?i=elasticsearch&theme=light" height="36" alt="Elasticsearch" /> | **Monitoring and logs** | ELK log analysis, Kafka and Autosys job and batch monitoring |
-| <img src="https://skillicons.dev/icons?i=linux&theme=light" height="36" alt="Linux" /> | **Process** | ServiceNow and JIRA incident workflow, change and release support, DR drills |
+<img src="https://skillicons.dev/icons?i=java&theme=light" height="34" alt="Java" />&nbsp;&nbsp;**Production support (L2/L3)**
+<br />
+Incident management, RCA, problem follow-through until closure.
+
+<img src="https://skillicons.dev/icons?i=spring&theme=light" height="34" alt="Spring" />&nbsp;&nbsp;**Application investigation**
+<br />
+Java and Spring applications on Tomcat, REST API failures, database checks.
+
+<img src="https://skillicons.dev/icons?i=elasticsearch&theme=light" height="34" alt="Elasticsearch" />&nbsp;&nbsp;**Monitoring and logs**
+<br />
+ELK log analysis, Kafka and Autosys job and batch monitoring.
+
+<img src="https://skillicons.dev/icons?i=linux&theme=light" height="34" alt="Linux" />&nbsp;&nbsp;**Process**
+<br />
+ServiceNow and JIRA incident workflow, change and release support, DR drills.
 
 ## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,bash,spring,angular&theme=light" height="54" alt="Java, Python, Shell, Spring, Angular" />
+<img src="https://skillicons.dev/icons?i=java&theme=light" height="52" alt="Java" />
+<img src="https://skillicons.dev/icons?i=python&theme=light" height="52" alt="Python" />
+<img src="https://skillicons.dev/icons?i=bash&theme=light" height="52" alt="Shell" />
+<img src="https://skillicons.dev/icons?i=spring&theme=light" height="52" alt="Spring MVC" />
+<img src="https://skillicons.dev/icons?i=angular&theme=light" height="52" alt="Angular" />
+<img src="https://skillicons.dev/icons?i=postgresql&theme=light" height="52" alt="PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=light" height="52" alt="MySQL" />
+<img src="https://skillicons.dev/icons?i=kafka&theme=light" height="52" alt="Kafka" />
+<img src="https://skillicons.dev/icons?i=elasticsearch&theme=light" height="52" alt="ELK" />
+<img src="https://skillicons.dev/icons?i=linux&theme=light" height="52" alt="Linux" />
+<img src="https://skillicons.dev/icons?i=github&theme=light" height="52" alt="GitHub" />
 
 <br />
 
-<sub>Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; Shell &nbsp;·&nbsp; Spring MVC &nbsp;·&nbsp; Angular</sub>
-
+Java · Python · Shell · Spring MVC · Angular
 <br />
-<br />
-
-<img src="https://skillicons.dev/icons?i=postgresql,mysql,kafka,elasticsearch,linux,github&theme=light" height="54" alt="PostgreSQL, MySQL, Kafka, Elasticsearch, Linux, GitHub" />
+PostgreSQL · MySQL · Kafka · ELK · Linux · GitHub
 
 <br />
 
-<sub>PostgreSQL &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; Kafka &nbsp;·&nbsp; ELK &nbsp;·&nbsp; Linux &nbsp;·&nbsp; GitHub</sub>
-
-</div>
-
-<br />
-
-<div align="center">
-
-<sub>Also working with &nbsp; Oracle &nbsp;·&nbsp; SQL &nbsp;·&nbsp; REST APIs &nbsp;·&nbsp; Tomcat &nbsp;·&nbsp; Autosys &nbsp;·&nbsp; ServiceNow &nbsp;·&nbsp; JIRA</sub>
+<sub>Also working with Oracle · SQL · REST APIs · Tomcat · Autosys · ServiceNow · JIRA</sub>
 
 </div>
 
@@ -77,13 +91,11 @@ the change small, and verify with tests and CI before calling it done.
 Ten merged pull requests in external projects as of December 2026.
 Selected:
 
-| Project | Pull request | Change |
-|---|---|---|
-| lelianto/dbraft | [#161](https://github.com/lelianto/dbraft/pull/161) | Configurable gzip compression across engines |
-| mhnuk2007/finsim | [#416](https://github.com/mhnuk2007/finsim/pull/416) | Incomplete result when Live skips required balance assertions |
-| mhnuk2007/finsim | [#415](https://github.com/mhnuk2007/finsim/pull/415) | Accessible names for Roadmap link and clock text |
-| mhnuk2007/finsim | [#414](https://github.com/mhnuk2007/finsim/pull/414) | Exclude missing Cockpit bundles from SPA fallback |
-| mhnuk2007/finsim | [#413](https://github.com/mhnuk2007/finsim/pull/413) | Preserve Cockpit query parameters on trailing-slash redirect |
+- **lelianto/dbraft** [#161](https://github.com/lelianto/dbraft/pull/161) — configurable gzip compression across engines
+- **mhnuk2007/finsim** [#416](https://github.com/mhnuk2007/finsim/pull/416) — incomplete result when Live skips required balance assertions
+- **mhnuk2007/finsim** [#415](https://github.com/mhnuk2007/finsim/pull/415) — accessible names for Roadmap link and clock text
+- **mhnuk2007/finsim** [#414](https://github.com/mhnuk2007/finsim/pull/414) — exclude missing Cockpit bundles from SPA fallback
+- **mhnuk2007/finsim** [#413](https://github.com/mhnuk2007/finsim/pull/413) — preserve Cockpit query parameters on trailing-slash redirect
 
 ## Currently
 
@@ -91,8 +103,6 @@ Selected:
 - Writing production-support checklists and RCA playbooks from real incident experience
 
 <div align="center">
-
-<br />
 
 <sub>Commits are GPG-signed.</sub>
 
