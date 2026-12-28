@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="Sathiyaseelan S — Java Production Support Engineer (L2/L3), Chennai, India" width="100%" />
+<img src="./banner.png?v=5" alt="Sathiyaseelan S — Java Production Support Engineer (L2/L3), Chennai, India" width="100%" />
 
 <br />
 <br />
