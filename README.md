@@ -57,3 +57,10 @@ Ten merged pull requests in external projects as of December 2026. Selected:
 - Writing production-support checklists and RCA playbooks from real incident experience
 
 <div align="center"><sub>Commits are GPG-signed.</sub></div>
+
+## ORCID
+
+[![ORCID iD](https://img.shields.io/badge/ORCID-0009--0008--5211--8437-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0008-5211-8437)
+
+ORCID iD: [0009-0008-5211-8437](https://orcid.org/0009-0008-5211-8437)
+
