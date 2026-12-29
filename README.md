@@ -43,9 +43,12 @@ I keep production applications running — incident triage, root-cause analysis,
 
 ## Selected open-source contributions
 
-Ten merged pull requests in external projects as of December 2026. Selected:
+Thirteen merged pull requests in external projects as of December 2026. Selected:
 
+- **apache/seatunnel** [#14265](https://github.com/apache/seatunnel/pull/14265) — Gong source connector
+- **jenkinsci/pipeline-dora-metrics-plugin** [#108](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/pull/108) — keep recovery time stable when builds overlap
 - **lelianto/dbraft** [#161](https://github.com/lelianto/dbraft/pull/161) — configurable gzip compression across engines
+- **mhnuk2007/finsim** [#485](https://github.com/mhnuk2007/finsim/pull/485) — stale IN_PROGRESS recovery in the API contract and catalogue
 - **mhnuk2007/finsim** [#416](https://github.com/mhnuk2007/finsim/pull/416) — incomplete result when Live skips required balance assertions
 - **mhnuk2007/finsim** [#415](https://github.com/mhnuk2007/finsim/pull/415) — accessible names for Roadmap link and clock text
 - **mhnuk2007/finsim** [#414](https://github.com/mhnuk2007/finsim/pull/414) — exclude missing Cockpit bundles from SPA fallback
@@ -54,6 +57,9 @@ Ten merged pull requests in external projects as of December 2026. Selected:
 ## Currently
 
 - Contributing to open-source projects in Java, Python, Shell, SQL and TypeScript
+- Building [shaded-jar-origin](https://github.com/sathiya6060/shaded-jar-origin) — finds shaded Java libraries in fat jars by bytecode fingerprint, even after package relocation and metadata removal
+- Open pull requests under review include [awslabs/visual-asset-management-system #3162](https://github.com/awslabs/visual-asset-management-system/pull/3162), [microprofile/microprofile-open-api #788](https://github.com/microprofile/microprofile-open-api/pull/788) and [valkey-io/valkey-glide #8461](https://github.com/valkey-io/valkey-glide/pull/8461)
+- Reported [apache/netbeans #9963](https://github.com/apache/netbeans/issues/9963) — Maven single nested test run uses the outer class name, so Surefire runs 0 tests
 - Writing production-support checklists and RCA playbooks from real incident experience
 
 <div align="center"><sub>Commits are GPG-signed.</sub></div>
